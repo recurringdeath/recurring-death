@@ -1153,6 +1153,37 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+      .spotify-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 14px 30px;
+    border: 1px solid #1db954;
+    border-radius: 50px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.spotify-play {
+    color: #1db954;
+    transition: color 0.3s ease;
+}
+
+.spotify-button:hover {
+    background: #1db954;
+    color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(29, 185, 84, 0.4);
+}
+
+.spotify-button:hover .spotify-play {
+    color: #000;
+}  
     </style>
 </head>
 
@@ -1706,7 +1737,14 @@ footer p {
                 loading="lazy">
             </iframe>
         </div>
-
+        
+        <a class="spotify-button"
+           href="https://open.spotify.com/track/1TkrAerobuRc3OBSHKuuk3?si=944077fc894c4f30"
+           target="_blank"
+           rel="noopener noreferrer">
+            <span class="spotify-play">▶</span>
+            LISTEN ON SPOTIFY
+        </a>
     </div>
 
 </section>
